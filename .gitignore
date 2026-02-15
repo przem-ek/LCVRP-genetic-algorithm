@@ -1,0 +1,42 @@
+# --- Visual Studio ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Build Output ---
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+bld/
+bin/
+obj/
+
+# ---- Data ----
+data/
+
+# --- Compiled Binary Files ---
+*.exe
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.pdb
+*.ilk
+*.exp
+*.obj
+*.idb
+
+# --- IntelliSense / Browsing ---
+*.sdf
+*.opensdf
+*.ipch
+
+# --- Windows specific ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
